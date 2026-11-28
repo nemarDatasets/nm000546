@@ -1,0 +1,69 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yuri Kriel": {
+      "orcid": "0000-0001-6594-8159"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.3399220",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0163733",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000546",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000546",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Yuri Kriel - PLoS article 1 data.xlsx",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Forehead (prefrontal) deoxygenated-hemoglobin (HHb) change, averaged to 1-s resolution, recorded with near-infrared spectroscopy during exercise conditions in 12 participants. The dataset is a BIDS-NIRS (SNIRF) conversion of a spreadsheet deposited alongside a study comparing active and passive recovery periods during high intensity intermittent exercise. It contains 36 single-channel HbR recordings, one per subject and condition.",
+  "methods_description": "Original authors averaged the forehead NIRS deoxygenated-hemoglobin signal to 1-s values for each subject and exercise condition. The per-subject columns were converted from the spreadsheet to SNIRF with values unchanged. The values are expressed as change from the start of the recording.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "deoxygenated hemoglobin"
+    },
+    {
+      "term": "high intensity intermittent exercise"
+    },
+    {
+      "term": "prefrontal cortex oxygenation"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    }
+  ],
+  "source_hash": "f456ba713601c7e00ef5bf4977c903289ece2f9d42719f45a1ef2c9252107c3a"
+}
