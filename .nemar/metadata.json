@@ -1,11 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men",
+  "description": "Prefrontal (forehead) deoxygenated hemoglobin (HHb) change recorded by near-infrared spectroscopy at 1-s resolution during high intensity intermittent exercise with active versus passive recovery periods in sedentary men aged 18-30. The BIDS-NIRS derivative contains 36 single-channel HbR recordings from 12 participants, converted to SNIRF from the original spreadsheet with values unchanged.",
+  "methods_description": "Original authors averaged HHb change to 1-s values. Per-subject, per-condition spreadsheet columns were converted to SNIRF format without changing the values. Values start at 0 (change from the start of each condition). Unit, device, wavelengths and optode positions are not stated by the source.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Yuri Kriel": {
       "orcid": "0000-0001-6594-8159"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "deoxygenated hemoglobin"
+    },
+    {
+      "term": "high intensity intermittent exercise"
+    },
+    {
+      "term": "active recovery"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.3399220",
@@ -28,42 +60,16 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Yuri Kriel - PLoS article 1 data.xlsx",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "formats": [
     ".json",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Forehead (prefrontal) deoxygenated-hemoglobin (HHb) change, averaged to 1-s resolution, recorded with near-infrared spectroscopy during exercise conditions in 12 participants. The dataset is a BIDS-NIRS (SNIRF) conversion of a spreadsheet deposited alongside a study comparing active and passive recovery periods during high intensity intermittent exercise. It contains 36 single-channel HbR recordings, one per subject and condition.",
-  "methods_description": "Original authors averaged the forehead NIRS deoxygenated-hemoglobin signal to 1-s values for each subject and exercise condition. The per-subject columns were converted from the spreadsheet to SNIRF with values unchanged. The values are expressed as change from the start of the recording.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "deoxygenated hemoglobin"
-    },
-    {
-      "term": "high intensity intermittent exercise"
-    },
-    {
-      "term": "prefrontal cortex oxygenation"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    }
-  ],
-  "source_hash": "f456ba713601c7e00ef5bf4977c903289ece2f9d42719f45a1ef2c9252107c3a"
+  "source_hash": "da78be0b95ee296d666d8e5a025b6352257bcd1f534c322521724b7a476b6b68"
 }
