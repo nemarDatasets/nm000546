@@ -1,0 +1,28 @@
+# Yuri Kriel - PLoS article 1 data.xlsx
+
+Source: doi:10.6084/m9.figshare.3399220 (CC-BY-4.0). Authors as listed by the source: Yuri Kriel.
+References: https://doi.org/10.1371/journal.pone.0163733
+
+Forehead (prefrontal) deoxygenated-hemoglobin change at 1-s resolution during exercise conditions, per subject.
+
+This BIDS-NIRS conversion holds 36 recording(s) from 12 participant label(s). Dataset type: derivative.
+
+## What the data are
+- One recording per subject and condition (the condition blocks of the source sheet), single channel HHb (label HbR).
+- Values start at 0 in the source (change from the start); trailing empty cells are not copied.
+
+## What was changed in conversion
+- Spreadsheet columns converted to SNIRF; values unchanged.
+
+## Not stated by the source (left n/a, NaN or nominal)
+- Unit of HHb change.
+- Device and wavelengths: probe/wavelengths is [0, 0], a placeholder required by readers.
+- Optode positions (NaN).
+
+## Reading the files
+These files hold HbR only. Released MNE (1.13.2) needs HbO and HbR together and cannot open them; mne-python PR #14562 (single-chromophore support) would. h5py or pysnirf2 read them directly.
+
+## Ethics
+Ethics statement, verbatim from Europe PMC full text PMC5038964 (doi:10.1371/journal.pone.0163733, the article the dataset accompanies), Methods / Ethics statement:
+
+> This research project was approved by the human research ethics committee of the University of the Sunshine Coast (S/13/472). All participants received a research project information sheet before providing written informed consent.

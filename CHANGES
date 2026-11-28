@@ -1,0 +1,5 @@
+1.0.0 2026-11-28
+  - Spreadsheet columns converted to SNIRF; values unchanged.
+  - Sheets 'NIRS LVL (1sec)' and 'NIRS GN (1sec)' are muscle sites, not brain, and are not converted.
+  - Sheets with heart rate, power and VO2 are not converted (different lengths; alignment to the NIRS columns not stated).
+  - MEAN and SD columns are not converted.
