@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men",
-  "description": "Prefrontal (forehead) deoxygenated hemoglobin (HHb) change recorded by near-infrared spectroscopy at 1-s resolution during high intensity intermittent exercise with active versus passive recovery periods in sedentary men aged 18-30. The BIDS-NIRS derivative contains 36 single-channel HbR recordings from 12 participants, converted to SNIRF from the original spreadsheet with values unchanged.",
-  "methods_description": "Original authors averaged HHb change to 1-s values. Per-subject, per-condition spreadsheet columns were converted to SNIRF format without changing the values. Values start at 0 (change from the start of each condition). Unit, device, wavelengths and optode positions are not stated by the source.",
+  "description": "Forehead (prefrontal) deoxygenated hemoglobin (HHb) change recorded with near-infrared spectroscopy at 1-s resolution in sedentary men aged 18-30 during high intensity intermittent exercise with active versus passive recovery periods. The BIDS-NIRS conversion contains 36 recordings from 12 participants, with one single-channel HbR recording per subject and condition. It is a derivative of the figshare data deposit accompanying the associated PLOS ONE article.",
+  "methods_description": "Deoxygenated hemoglobin change was measured over the forehead and averaged to 1-s values by the original authors. The per-subject spreadsheet columns were converted to SNIRF with values unchanged. Values start at 0, representing change from the start of recording. Units, device, wavelengths and optode positions are not stated by the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,13 +16,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "deoxygenated hemoglobin"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "high intensity intermittent exercise"
     },
     {
-      "term": "active recovery"
+      "term": "tissue oxygenation"
+    },
+    {
+      "term": "deoxygenated hemoglobin"
     },
     {
       "term": "prefrontal cortex"
@@ -31,11 +34,6 @@
       "term": "Exercise",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -71,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "da78be0b95ee296d666d8e5a025b6352257bcd1f534c322521724b7a476b6b68"
+  "source_hash": "497d0061ad101d621527059a4aa53c98c782d8062cf2597b15b9aa6f59a29c43"
 }
