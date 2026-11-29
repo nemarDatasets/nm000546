@@ -1,7 +1,13 @@
+1.0.2 2026-11-29
+  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.0).
+  - No data file changed.
+
+1.0.1 2026-11-28
+  - Corrected dataset_description Name/Authors from the source record and article. Name: the figshare record (doi:10.6084/m9.figshare.3399220) is titled with its file name ('Yuri Kriel - PLoS article 1 data.xlsx'); the dataset is named after the article it accompanies (doi:10.1371/journal.pone.0163733). Authors: as listed by the figshare record (one creator).
+
 1.0.0 2026-11-28
   - Spreadsheet columns converted to SNIRF; values unchanged.
   - Sheets 'NIRS LVL (1sec)' and 'NIRS GN (1sec)' are muscle sites, not brain, and are not converted.
   - Sheets with heart rate, power and VO2 are not converted (different lengths; alignment to the NIRS columns not stated).
   - MEAN and SD columns are not converted.
-1.0.1 2026-11-28
-  - Corrected dataset_description Name/Authors from the source record and article. Name: the figshare record (doi:10.6084/m9.figshare.3399220) is titled with its file name ('Yuri Kriel - PLoS article 1 data.xlsx'); the dataset is named after the article it accompanies (doi:10.1371/journal.pone.0163733). Authors: as listed by the figshare record (one creator).
