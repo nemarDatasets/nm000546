@@ -1,7 +1,7 @@
 {
   "Name": "Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -10,7 +10,7 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.6084/m9.figshare.3399220",
-      "DOI": "doi:10.6084/m9.figshare.3399220"
+      "DOI": "10.6084/m9.figshare.3399220"
     }
   ],
   "ReferencesAndLinks": [
@@ -28,5 +28,6 @@
   ],
   "EthicsApprovals": [
     "This research project was approved by the human research ethics committee of the University of the Sunshine Coast (S/13/472). All participants received a research project information sheet before providing written informed consent."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite Yuri Kriel. \"Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men\". https://doi.org/10.6084/m9.figshare.3399220, and this NEMAR deposit."
 }
