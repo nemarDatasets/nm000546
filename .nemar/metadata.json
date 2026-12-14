@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yuri Kriel - PLoS article 1 data.xlsx",
-  "description": "Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men. Forehead (prefrontal) deoxygenated hemoglobin (HHb) change at 1 Hz from 12 sedentary young men across three exercise/recovery protocols (36 SNIRF files from sheet 'NIRS FH (1sec)'; muscle NIRS, HR, power, VO2, and summary columns omitted).",
-  "methods_description": "Prefrontal HHb change was measured by NIRS during exercise conditions (active recovery, passive recovery, and rest) and averaged by the original authors to 1-s values. The per-subject columns were converted to SNIRF as a single HbR channel, with values starting at 0 as change from the start of recording. Device, wavelengths, units and optode positions were not stated by the source.",
+  "description": "This dataset contains forehead (prefrontal) deoxygenated hemoglobin (HHb) change recorded with near-infrared spectroscopy at 1-s resolution in 12 sedentary young men during high intensity intermittent exercise. Recordings cover active recovery, passive recovery and a further condition (rec), with one SNIRF recording per subject and condition. It is a BIDS-NIRS conversion of the prefrontal sheet of the original Figshare workbook accompanying a PLOS ONE study of local tissue oxygenation.",
+  "methods_description": "Prefrontal HHb change was measured by NIRS and averaged to 1-s values by the original authors. The per-subject columns of sheet 'NIRS FH (1sec)' were converted to SNIRF without filtering, resampling or rescaling. Muscle NIRS, heart rate, power and VO2 sheets were omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "active recovery"
     },
     {
-      "term": "tissue oxygenation"
+      "term": "prefrontal cortex"
     },
     {
       "term": "Exercise",
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0d45014d45733992202c79225bfed8a0f3a7d7b71a88627ec014e2f3bdaccbd1"
+  "source_hash": "9d2d13a4f5d6666b2378fb0fa5cfe373ef750740e0787ec87db9af7f7aeb9fa5"
 }
