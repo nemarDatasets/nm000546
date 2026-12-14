@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yuri Kriel - PLoS article 1 data.xlsx",
-  "description": "Forehead (prefrontal) deoxygenated hemoglobin (HHb) change at 1 Hz from 12 sedentary young men across three cycle-ergometer conditions (task-act: HIIT with active recovery; task-pass: HIIT with passive recovery; task-rec: active-recovery protocol with HIIT bouts replaced by passive periods), converted to 36 SNIRF files from sheet 'NIRS FH (1sec)' of the Figshare v1 workbook; muscle NIRS, HR, power, VO2, and workbook summary columns are omitted. Source title: Yuri Kriel - PLoS article 1 data.xlsx (Kriel et al., 2016, PLOS ONE).",
-  "methods_description": "Prefrontal HHb change was measured by NIRS during three conditions (HIITACT = task-act, HIITPASS = task-pass, REC = task-rec) and averaged by the original authors to 1-s values. The per-subject columns from sheet 'NIRS FH (1sec)' were converted unchanged to SNIRF as a single HbR channel, with values starting at 0 as change from the start of recording. Device, wavelengths, units and optode positions were not stated by the source.",
+  "description": "This dataset contains prefrontal (forehead) near-infrared spectroscopy recordings of deoxygenated hemoglobin (HHb) change at 1-s resolution from 12 sedentary young men performing cycle-ergometer exercise. Each participant completed three conditions: high-intensity intermittent exercise with active recovery, high-intensity intermittent exercise with passive recovery, and a recovery-only protocol. It is a BIDS-NIRS (SNIRF) conversion of the data deposited with Kriel et al. (2016, PLOS ONE), with values left unchanged from the source.",
+  "methods_description": "Forehead NIRS HHb change was recorded at 1 s resolution during cycle-ergometer exercise: four high-intensity bouts with active or passive recovery, plus a recovery-only condition. Per-subject columns from the source spreadsheet were converted to SNIRF without filtering, resampling or rescaling. Muscle NIRS, heart rate, power and VO2 sheets were omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,21 +19,21 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "deoxygenated hemoglobin"
-    },
-    {
       "term": "high intensity intermittent exercise"
     },
     {
-      "term": "active recovery"
+      "term": "prefrontal cortex oxygenation"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "deoxygenated hemoglobin"
     },
     {
       "term": "Exercise",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "active recovery"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9d2d13a4f5d6666b2378fb0fa5cfe373ef750740e0787ec87db9af7f7aeb9fa5"
+  "source_hash": "bbbb6ac922c0d9b661ad845d936ef68e6bab5c36abb3c12ee8369484302ffc22"
 }
