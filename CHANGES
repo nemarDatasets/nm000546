@@ -1,3 +1,7 @@
+1.0.5 2026-12-14
+  - Set dataset_description.json Name and catalog title to the pinned Figshare v1 record title "Yuri Kriel - PLoS article 1 data.xlsx" and pinned SourceDatasets to doi:10.6084/m9.figshare.3399220.v1.
+  - Kept the descriptive study title in README and citations, documented all omitted source workbook sheets/signals ('NIRS LVL (1sec)', 'NIRS GN (1sec)', 'HR (1sec)', 'Power (1sec)', 'VO2 (5sec)', MEAN/SD columns) in README conversion notes, and added .gitattributes and LICENSE (CC-BY-4.0).
+
 1.0.4 2026-12-12
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.

@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men",
-  "description": "This dataset contains forehead (prefrontal) deoxygenated hemoglobin (HHb) change recorded with near-infrared spectroscopy at 1-s resolution in 12 sedentary young men. It compares active versus passive recovery periods during high intensity intermittent exercise, with one recording per participant and condition. It is a BIDS-NIRS (SNIRF) conversion of the original figshare spreadsheet data, with values unchanged.",
+  "title": "Yuri Kriel - PLoS article 1 data.xlsx",
+  "description": "Data from: The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men. Forehead (prefrontal) deoxygenated hemoglobin (HHb) change at 1 Hz from 12 sedentary young men across three exercise/recovery protocols (36 SNIRF files from sheet 'NIRS FH (1sec)'; muscle NIRS, HR, power, VO2, and summary columns omitted).",
   "methods_description": "Prefrontal HHb change was measured by NIRS during exercise conditions (active recovery, passive recovery, and rest) and averaged by the original authors to 1-s values. The per-subject columns were converted to SNIRF as a single HbR channel, with values starting at 0 as change from the start of recording. Device, wavelengths, units and optode positions were not stated by the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
@@ -38,7 +38,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.6084/m9.figshare.3399220",
+      "identifier": "10.6084/m9.figshare.3399220.v1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
