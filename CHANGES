@@ -1,3 +1,6 @@
+1.0.6 2026-12-14
+  - Document explicit label-to-condition mappings in README and catalog metadata (task-act = HIITACT, task-pass = HIITPASS, task-rec = REC per PLOS ONE 10.1371/journal.pone.0163733).
+
 1.0.5 2026-12-14
   - Set dataset_description.json Name and catalog title to the pinned Figshare v1 record title "Yuri Kriel - PLoS article 1 data.xlsx" and pinned SourceDatasets to doi:10.6084/m9.figshare.3399220.v1.
   - Kept the descriptive study title in README and citations, documented all omitted source workbook sheets/signals ('NIRS LVL (1sec)', 'NIRS GN (1sec)', 'HR (1sec)', 'Power (1sec)', 'VO2 (5sec)', MEAN/SD columns) in README conversion notes, and added .gitattributes and LICENSE (CC-BY-4.0).

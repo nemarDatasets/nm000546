@@ -9,7 +9,10 @@ Forehead (prefrontal) deoxygenated-hemoglobin (`HHb`) change at 1-s resolution d
 This BIDS-NIRS conversion holds 36 recording(s) (`8.293889` header-measured hours) from 12 participant label(s). Dataset type: `derivative`.
 
 ## What the data are
-- One recording per subject and condition (`task-act`, `task-pass`, `task-rec`), single channel HHb (labeled `HbR`).
+- One recording per subject across the three cycle-ergometer conditions defined in Kriel et al. (2016, PLOS ONE, `doi:10.1371/journal.pone.0163733`):
+  - `task-act` (`HIITACT`): high-intensity intermittent exercise (HIIT, four bouts) with active recovery periods between bouts.
+  - `task-pass` (`HIITPASS`): HIIT (four bouts) with passive recovery periods between bouts.
+  - `task-rec` (`REC`): active-recovery protocol with the four HIIT bouts replaced by passive rest periods.
 - Values start at 0 in the source (change from the start); trailing empty cells are not copied.
 
 ## Conversion and omitted sheets/signals
