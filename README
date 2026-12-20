@@ -43,12 +43,13 @@ Yuri Kriel (2016). "Yuri Kriel - PLoS article 1 data.xlsx". Figshare Dataset (ve
 
 ## At a glance
 
-- 12 participant(s); 36 SNIRF recording(s); `8.293889` h; task(s): `act`, `pass`, `rec`; device (sidecar): `n/a`; sampling `1.0 Hz` (prefrontal sheet `'NIRS FH (1sec)'` copied unchanged).
+- 12 participant(s); 36 SNIRF recording(s); `8.293889` h; task(s): `act`, `pass`, `rec`; device (sidecar): `n/a`; 1 channel per recording (prefrontal HHb); sampling `1.0 Hz` (prefrontal sheet `'NIRS FH (1sec)'` copied unchanged).
 
 ## File Layout
 
 - `dataset_description.json`: BIDS dataset metadata, authorship, license (`CC-BY-4.0`), ethics approval, and `SourceDatasets` provenance.
 - `participants.tsv` and `participants.json`: Participant metadata for all 12 subjects (`sub-01` through `sub-12`).
-- `sub-<label>/nirs/`: Raw fNIRS recordings in SNIRF format (`.snirf`) with accompanying `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv` sidecars (36 recordings total across 12 subjects).
-- `derivatives/`: Pre-computed/derived outputs from the upstream release.
+- `LICENSE`: Official CC-BY-4.0 license text.
+- `sub-<label>/nirs/`: Derivative fNIRS recordings in SNIRF format (`.snirf`) with accompanying `*_nirs.json` and `*_channels.tsv` sidecars (36 recordings total across 12 subjects, 1 channel per recording at 1.0 Hz; no `*_optodes.tsv`, `*_coordsystem.json`, or `*_events.tsv` files are present).
+- `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Figshare release.
 - `CHANGES`: Version history and conversion changelog.

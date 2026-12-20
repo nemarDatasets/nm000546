@@ -1,7 +1,7 @@
 {
   "Name": "Yuri Kriel - PLoS article 1 data.xlsx",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -23,7 +23,7 @@
       "Description": "Deoxygenated hemoglobin (HHb) change averaged to 1-s values by the authors (sheet 'NIRS FH (1sec)')."
     },
     {
-      "Name": "nemar-digestion-framework fNIRS intake round 2 (claude-fnirs-intake2)",
+      "Name": "nemar-digestion-framework fNIRS intake",
       "Description": "Format conversion of the per-subject 1-s columns of sheet 'NIRS FH (1sec)' to SNIRF; values unchanged."
     }
   ],

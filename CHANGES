@@ -1,16 +1,21 @@
-1.0.6 2026-12-14
+1.0.7	2026-12-20
+  - Added official NEMAR CC-BY-4.0 LICENSE file.
+  - Corrected README File Layout to match actual files on disk (derivative SNIRF recordings with *_nirs.json and *_channels.tsv only, 1 channel per recording at 1.0 Hz, and curation-generated derivatives/neuralreport/).
+  - Removed worker tag from GeneratedBy[1].Name in dataset_description.json and normalized CHANGES headers to tab-delimited format.
+
+1.0.6	2026-12-14
   - Document explicit label-to-condition mappings in README and catalog metadata (task-act = HIITACT, task-pass = HIITPASS, task-rec = REC per PLOS ONE 10.1371/journal.pone.0163733).
 
-1.0.5 2026-12-14
+1.0.5	2026-12-14
   - Set dataset_description.json Name and catalog title to the pinned Figshare v1 record title "Yuri Kriel - PLoS article 1 data.xlsx" and pinned SourceDatasets to doi:10.6084/m9.figshare.3399220.v1.
   - Kept the descriptive study title in README and citations, documented all omitted source workbook sheets/signals ('NIRS LVL (1sec)', 'NIRS GN (1sec)', 'HR (1sec)', 'Power (1sec)', 'VO2 (5sec)', MEAN/SD columns) in README conversion notes, and added .gitattributes and LICENSE (CC-BY-4.0).
 
-1.0.4 2026-12-12
+1.0.4	2026-12-12
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-01
+1.0.3	2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
   - Enrichment: README citation section.
@@ -18,15 +23,15 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-29
+1.0.2	2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.0).
   - No data file changed.
 
-1.0.1 2026-11-28
+1.0.1	2026-11-28
   - Corrected dataset_description Name/Authors from the source record and article. Name: the figshare record (doi:10.6084/m9.figshare.3399220) is titled with its file name ('Yuri Kriel - PLoS article 1 data.xlsx'); the dataset is named after the article it accompanies (doi:10.1371/journal.pone.0163733). Authors: as listed by the figshare record (one creator).
 
-1.0.0 2026-11-28
+1.0.0	2026-11-28
   - Spreadsheet columns converted to SNIRF; values unchanged.
   - Sheets 'NIRS LVL (1sec)' and 'NIRS GN (1sec)' are muscle sites, not brain, and are not converted.
   - Sheets with heart rate, power and VO2 are not converted (different lengths; alignment to the NIRS columns not stated).
