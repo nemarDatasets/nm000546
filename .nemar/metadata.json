@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yuri Kriel - PLoS article 1 data.xlsx",
-  "description": "This dataset provides prefrontal (forehead) deoxygenated hemoglobin (HHb) changes measured with near-infrared spectroscopy at 1-s resolution in 12 sedentary young men during cycle-ergometer exercise. Three conditions are included: high-intensity intermittent exercise with active recovery, the same exercise with passive recovery, and a recovery-only protocol. It is a BIDS-NIRS (SNIRF) conversion of the data supporting a study on how recovery type affects local tissue oxygenation.",
-  "methods_description": "Participants performed cycle-ergometer protocols consisting of four high-intensity bouts with active or passive recovery, or a recovery-only condition. Prefrontal HHb change (starting at 0) was averaged to 1-s values by the original authors and converted unchanged to SNIRF, one channel per recording.",
+  "description": "This dataset contains forehead (prefrontal) near-infrared spectroscopy recordings of deoxygenated hemoglobin (HHb) change at 1-s resolution from 12 sedentary young men performing cycle-ergometer exercise. Each participant completed three conditions: high-intensity intermittent exercise (HIIT) with active recovery, HIIT with passive recovery, and a recovery-only protocol. The data were converted to BIDS-NIRS (SNIRF) from a Figshare deposit accompanying a PLOS ONE study of local tissue oxygenation.",
+  "methods_description": "Prefrontal HHb change values (starting at 0, change from the start) were taken from the 'NIRS FH (1sec)' sheet of the source workbook and converted per subject and condition to SNIRF files, with values copied unchanged and no filtering, resampling, or rescaling. Muscle NIRS, heart rate, power, and VO2 sheets were omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -71,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5314fd90b2959624acebb93748b054352b9e090dff3f774c11f751691cb3d3eb"
+  "source_hash": "d349b73db9c051f748ccbd90c6883db786fe15be6ae564ab24c7d4b57f38cbd9"
 }
