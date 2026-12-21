@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Yuri Kriel - PLoS article 1 data.xlsx",
-  "description": "This dataset provides prefrontal (forehead) deoxygenated-hemoglobin (HHb) change recorded with near-infrared spectroscopy at 1-s resolution in 12 sedentary young men during cycle-ergometer exercise. It covers three conditions: high-intensity intermittent exercise with active recovery, high-intensity intermittent exercise with passive recovery, and an active-recovery protocol with passive rest in place of the exercise bouts. The data were converted from a Figshare spreadsheet to SNIRF format and accompany a study of local tissue oxygenation during exercise recovery.",
-  "methods_description": "Participants performed four-bout high-intensity intermittent cycle-ergometer exercise with either active or passive recovery periods, plus a recovery-only control condition. Forehead NIRS HHb change was averaged to 1-s values by the original authors, then converted unchanged to SNIRF, one channel per recording.",
+  "description": "This dataset provides prefrontal (forehead) deoxygenated hemoglobin (HHb) changes measured with near-infrared spectroscopy at 1-s resolution in 12 sedentary young men during cycle-ergometer exercise. Three conditions are included: high-intensity intermittent exercise with active recovery, the same exercise with passive recovery, and a recovery-only protocol. It is a BIDS-NIRS (SNIRF) conversion of the data supporting a study on how recovery type affects local tissue oxygenation.",
+  "methods_description": "Participants performed cycle-ergometer protocols consisting of four high-intensity bouts with active or passive recovery, or a recovery-only condition. Prefrontal HHb change (starting at 0) was averaged to 1-s values by the original authors and converted unchanged to SNIRF, one channel per recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,19 +19,21 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "high intensity intermittent exercise"
-    },
-    {
-      "term": "tissue oxygenation"
-    },
-    {
-      "term": "prefrontal cortex"
+      "term": "high-intensity intermittent exercise"
     },
     {
       "term": "deoxygenated hemoglobin"
     },
     {
+      "term": "prefrontal cortex"
+    },
+    {
       "term": "active recovery"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "253b0ac32184f3ae6dca478778c9d12dbd184871a206eb42fcd625396c483614"
+  "source_hash": "5314fd90b2959624acebb93748b054352b9e090dff3f774c11f751691cb3d3eb"
 }
