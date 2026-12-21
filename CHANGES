@@ -1,6 +1,10 @@
+1.0.8	2026-12-21
+  - Documented all 12 subject-level sub-*/sub-*_scans.tsv files in README File Layout and corrected CHANGES 1.0.7 wording.
+  - Replaced internal GeneratedBy[1].Name label in dataset_description.json with 'BIDS-NIRS SNIRF converter'; bumped Version to 1.0.8.
+
 1.0.7	2026-12-20
   - Added official NEMAR CC-BY-4.0 LICENSE file.
-  - Corrected README File Layout to match actual files on disk (derivative SNIRF recordings with *_nirs.json and *_channels.tsv only, 1 channel per recording at 1.0 Hz, and curation-generated derivatives/neuralreport/).
+  - Corrected README File Layout to match actual files on disk (derivative SNIRF recordings with *_nirs.json, *_channels.tsv, and subject-level sub-*/sub-*_scans.tsv tables, 1 channel per recording at 1.0 Hz, and curation-generated derivatives/neuralreport/).
   - Removed worker tag from GeneratedBy[1].Name in dataset_description.json and normalized CHANGES headers to tab-delimited format.
 
 1.0.6	2026-12-14

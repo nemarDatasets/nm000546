@@ -1,7 +1,7 @@
 {
   "Name": "Yuri Kriel - PLoS article 1 data.xlsx",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -23,12 +23,12 @@
       "Description": "Deoxygenated hemoglobin (HHb) change averaged to 1-s values by the authors (sheet 'NIRS FH (1sec)')."
     },
     {
-      "Name": "nemar-digestion-framework fNIRS intake",
+      "Name": "BIDS-NIRS SNIRF converter",
       "Description": "Format conversion of the per-subject 1-s columns of sheet 'NIRS FH (1sec)' to SNIRF; values unchanged."
     }
   ],
   "EthicsApprovals": [
     "This research project was approved by the human research ethics committee of the University of the Sunshine Coast (S/13/472). All participants received a research project information sheet before providing written informed consent."
   ],
-  "HowToAcknowledge": "Please cite Yuri Kriel (2016). \"Yuri Kriel - PLoS article 1 data.xlsx\" (v1). https://doi.org/10.6084/m9.figshare.3399220.v1, the associated article https://doi.org/10.1371/journal.pone.0163733 (\"The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 \u2013 30 Year Old Sedentary Men\"), and this NEMAR deposit."
+  "HowToAcknowledge": "Please cite Yuri Kriel (2016). \"Yuri Kriel - PLoS article 1 data.xlsx\" (v1). https://doi.org/10.6084/m9.figshare.3399220.v1, the associated article https://doi.org/10.1371/journal.pone.0163733 (\"The Effect of Active versus Passive Recovery Periods during High Intensity Intermittent Exercise on Local Tissue Oxygenation in 18 – 30 Year Old Sedentary Men\"), and this NEMAR deposit."
 }

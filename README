@@ -50,6 +50,8 @@ Yuri Kriel (2016). "Yuri Kriel - PLoS article 1 data.xlsx". Figshare Dataset (ve
 - `dataset_description.json`: BIDS dataset metadata, authorship, license (`CC-BY-4.0`), ethics approval, and `SourceDatasets` provenance.
 - `participants.tsv` and `participants.json`: Participant metadata for all 12 subjects (`sub-01` through `sub-12`).
 - `LICENSE`: Official CC-BY-4.0 license text.
+- `sub-<label>/sub-<label>_scans.tsv`: All 12 subject-level scan tables (`sub-01` through `sub-12`), each listing the 3 SNIRF recordings for that subject with `acq_time` set to `n/a`.
 - `sub-<label>/nirs/`: Derivative fNIRS recordings in SNIRF format (`.snirf`) with accompanying `*_nirs.json` and `*_channels.tsv` sidecars (36 recordings total across 12 subjects, 1 channel per recording at 1.0 Hz; no `*_optodes.tsv`, `*_coordsystem.json`, or `*_events.tsv` files are present).
 - `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Figshare release.
 - `CHANGES`: Version history and conversion changelog.
+- `.bidsignore`, `.gitattributes`, `.github/`, `.nemar/`: Repository configuration and validation metadata.
